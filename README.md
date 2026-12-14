@@ -1,4 +1,8 @@
 # DREAM · 十二种美
+ 
+[在线展馆](https://twelve-aesthetics-dream.vercel.app/) · [展览图录](https://twelve-aesthetics-dream.vercel.app/catalog/) · [测试报告](REPORT.md)
+
+![Dream](shots/1440-00.jpg)
 
 python build.py 生成静态页面，python -m http.server 本地运行。
 
